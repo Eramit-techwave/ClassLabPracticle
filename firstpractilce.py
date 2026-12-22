@@ -7,3 +7,6 @@ print("Minimum:", np.min(arr))
 print("Maximum:", np.max(arr))
 print("Mean:", np.mean(arr))
 print("Median:", np.median(arr))
+print("Sum:", np.sum(arr))
+print("Standard Deviation:", np.std(arr))
+
